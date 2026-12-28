@@ -1,0 +1,57 @@
+{
+  "app": "TV Telugu",
+  "last_updated": "2026-12-28T09:26:45Z",
+  "stable": {
+    "latest_version": "1.0.0",
+    "latest_build": "1",
+    "releases": [
+      {
+        "version": "1.0.0",
+        "build": "1",
+        "previous_version": "",
+        "previous_build": "",
+        "date": "2026-12-28",
+        "channel": "stable",
+        "changes": [
+          {
+            "category": "New Features",
+            "items": [
+              "Added dynamic in-app updates with clean notifications.",
+              "Improved Live TV, Movies, and Series playback experience.",
+              "Added Chromecast and external streaming link support."
+            ]
+          },
+          {
+            "category": "Improvements",
+            "items": [
+              "Enhanced Mobile touch and Android TV remote navigation.",
+              "Improved app performance, stability, and theme visibility."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "beta": {
+    "latest_version": "1.0.40-beta.21",
+    "latest_build": "100450",
+    "releases": [
+      {
+        "version": "1.0.40-beta.21",
+        "build": "100450",
+        "previous_version": "",
+        "previous_build": "",
+        "date": "2026-12-28",
+        "channel": "beta",
+        "changes": [
+          {
+            "category": "New Features",
+            "items": [
+              "Add support for external stream links and sharing."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
