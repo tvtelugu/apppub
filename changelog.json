@@ -1,6 +1,6 @@
 {
   "app": "TV Telugu",
-  "last_updated": "2026-12-28T09:26:45Z",
+  "last_updated": "2026-12-28T10:51:55Z",
   "stable": {
     "latest_version": "1.0.0",
     "latest_build": "1",
@@ -33,9 +33,27 @@
     ]
   },
   "beta": {
-    "latest_version": "1.0.40-beta.21",
-    "latest_build": "100450",
+    "latest_version": "1.0.45-beta.1",
+    "latest_build": "100451",
     "releases": [
+      {
+        "version": "1.0.45-beta.1",
+        "build": "100451",
+        "previous_version": "1.0.40-beta.21",
+        "previous_build": "100450",
+        "date": "2026-12-28",
+        "channel": "beta",
+        "changes": [
+          {
+            "category": "New Features",
+            "items": [
+              "Integrate libtorrent4j and add torrent download service.",
+              "Add support for external stream links and sharing.",
+              "Improve stream resolution and header handling."
+            ]
+          }
+        ]
+      },
       {
         "version": "1.0.40-beta.21",
         "build": "100450",
