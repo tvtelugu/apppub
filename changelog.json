@@ -1,6 +1,6 @@
 {
   "app": "TV Telugu",
-  "last_updated": "2026-12-28T10:51:55Z",
+  "last_updated": "2026-12-28T11:35:48Z",
   "stable": {
     "latest_version": "1.0.0",
     "latest_build": "1",
@@ -33,9 +33,25 @@
     ]
   },
   "beta": {
-    "latest_version": "1.0.45-beta.1",
-    "latest_build": "100451",
+    "latest_version": "1.0.45-beta.2",
+    "latest_build": "100452",
     "releases": [
+      {
+        "version": "1.0.45-beta.2",
+        "build": "100452",
+        "previous_version": "1.0.45-beta.1",
+        "previous_build": "100451",
+        "date": "2026-12-28",
+        "channel": "beta",
+        "changes": [
+          {
+            "category": "New Features",
+            "items": [
+              "Add page state persistence and torrent settings."
+            ]
+          }
+        ]
+      },
       {
         "version": "1.0.45-beta.1",
         "build": "100451",
